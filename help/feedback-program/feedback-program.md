@@ -1,12 +1,12 @@
 ---
 title: Adobe反馈计划
 description: Adobe反馈计划
-hide: true
+index: true
 solution: CX Enterprise
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 9d6bb04c884f3ccdbe3a6f5ddfd6500984464b21
+source-git-commit: 17f0b74fedb2260a13d089bc6b3a3a6376a74ae6
 workflow-type: tm+mt
 source-wordcount: '530'
 ht-degree: 0%
@@ -77,8 +77,8 @@ Adobe反馈计划的参与完全是自愿的，旨在满足各种兴趣、产品
 
 有关更多信息和资格要求，请立即联系您的Adobe客户代表。
 
-[![登录按钮](assets/sign-in-button.svg){width="100"}](https://experienceleague.adobe.com/zh-hans/feedback-program){target="_blank"}
+[![登录按钮](assets/sign-in-button.svg){width="100"}](https://experienceleague.adobe.com/en/feedback-program){target="_blank"}
 
 <!--
-[!BADGE Join Today]{type=Informative url="https://experienceleague.adobe.com/zh-hans/feedback-program" newtab=true tooltip="Go to https://experienceleague.adobe.com/zh-hans/feedback-program"}
+[!BADGE Join Today]{type=Informative url="https://experienceleague.adobe.com/en/feedback-program" newtab=true tooltip="Go to https://experienceleague.adobe.com/en/feedback-program"}
 -->
