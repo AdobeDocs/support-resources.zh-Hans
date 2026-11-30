@@ -12,9 +12,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: 949dcba822f158faf303514f862430dd42c0e3d2
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '486'
 ht-degree: 11%
 ---
 # [!DNL Adobe Business Platform]和Admin Console常见问题解答
@@ -101,12 +101,7 @@ AAC将在未来的Workfront体验中为客户提供最佳更新和增强功能�
 
 +++**哪些培训资源可用于AAC？**
 
-&lt;https://helpx.adobe.com/cn/enterprise/using/admin-console.html >
+&lt;https://helpx.adobe.com/enterprise/using/admin-console.html >
 
 +++
 
-+++**AAC中有哪些新功能目前不适用于Workfront中的客户？**
-
-
-
-+++
