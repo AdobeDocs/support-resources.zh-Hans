@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ## 计划和评估流量
 
-我们建议云基础架构中的所有Adobe Commerce商家[利用这一组有关如何估计每年高峰假日销售季节的高峰季节流量](https://business.adobe.com/blog/how-to/the-5-ps-of-peak-season-performance-a-guide-to-preparing-your-infrastructure-for-high-traffic)的建议。
+我们建议云基础架构中的所有Adobe Commerce商家[利用这一组有关如何估计每年高峰假日销售季节的高峰季节流量](https://business.adobe.com/cn/blog/how-to/the-5-ps-of-peak-season-performance-a-guide-to-preparing-your-infrastructure-for-high-traffic)的建议。
 
 完成建议的估计后，如果您的团队已确定您认为需要额外容量的日期，请继续下一步以了解有关如何请求激增容量的信息。
 
@@ -45,21 +45,21 @@ ht-degree: 0%
 
 ## 请求激增容量
 
-云基础架构上的Adobe Commerce商家预计在假日季节需要额外容量，他们应通过我们的帮助中心[提交临时容量支持工单](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html)，并在工单中指明日期和预期的容量需求。 请注意，增加的容量需要您使用许可的超额容量。
+云基础架构上的Adobe Commerce商家预计在假日季节需要额外容量，他们应通过我们的帮助中心[提交临时容量支持工单](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html?lang=zh-Hans)，并在工单中指明日期和预期的容量需求。 请注意，增加的容量需要您使用许可的超额容量。
 
 >[!NOTE]
 >
 >我们建议至少提前48个营业时间提交这些票证，届时需要提供容量；此外，还建议尽量提前提交黑色星期五/网络星期一期间的申请，因为此期间的容量有限。
 
-在准备高峰期流量时需要更多指导？ 云基础架构上的Adobe Commerce商家可以联系他们的Adobe客户团队，以获取帮助、策略和规划提示，为成功的旺季做准备。 我们还建议查看[Adobe for Business博客](https://business.adobe.com/blog/)以获取全年策略提示。
+在准备高峰期流量时需要更多指导？ 云基础架构上的Adobe Commerce商家可以联系他们的Adobe客户团队，以获取帮助、策略和规划提示，为成功的旺季做准备。 我们还建议查看[Adobe for Business博客](https://business.adobe.com/cn/blog/)以获取全年策略提示。
 
 ## 相关阅读
 
-有关为高峰季节准备系统和团队的全面的跨解决方案核对清单和最佳实践，请参阅[Adobe DX统一假日准备指南](https://experienceleague.adobe.com/en/docs/support-resources/data-sheets/unified-holiday-readiness)。
+有关为高峰季节准备系统和团队的全面的跨解决方案核对清单和最佳实践，请参阅[Adobe DX统一假日准备指南](https://experienceleague.adobe.com/zh-hans/docs/support-resources/data-sheets/unified-holiday-readiness)。
 
 有关复查能力的资源：
 
-* [适用于Adobe Commerce on cloud的CPU分配计算](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html)
-* [检查云上的Adobe Commerce是否需要针对主机实例进行大小调整](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html)
-* [检查主机上云中Adobe Commerce的CPU配置](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html)
-* [识别并测量Adobe Commerce on cloud的中断](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html)
+* [适用于Adobe Commerce on cloud的CPU分配计算](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html?lang=zh-Hans)
+* [检查云上的Adobe Commerce是否需要针对主机实例进行大小调整](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html?lang=zh-Hans)
+* [检查主机上云中Adobe Commerce的CPU配置](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html?lang=zh-Hans)
+* [识别并测量Adobe Commerce on cloud的中断](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html?lang=zh-Hans)
