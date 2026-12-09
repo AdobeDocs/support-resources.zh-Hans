@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ ht-degree: 0%
 ![新](../adobe-support-tools-guide/assets/new.svg)新功能
 ![修复](../adobe-support-tools-guide/assets/fix.svg)修复和改进
 ![错误](../adobe-support-tools-guide/assets/bug.svg)已知问题
+
+## 2026年12月9日 — 在Experience League支持中提交Premium Learning案例
+
+1. 如果您已订阅Premium Learning，则现在可以在Experience League支持中提交有关Premium Learning的案例。
+
+1. Premium Learning权利不绑定到单个组织。 如果您登录的电子邮件地址有权访问Premium Learning，则您可以从所选的任何组织管理Premium Learning案例。
+
+1. 最初，案例只能通过经典案例表单提交。 Premium Learning的&#x200B;**AI聊天**&#x200B;将添加到未来版本中。
 
 ## 2026年9月15日 — 日本非上班时间支持的更新
 
@@ -147,7 +155,7 @@ ht-degree: 0%
 
 1. 按优先级排列的&#x200B;**[!UICONTROL 案例数]**&#x200B;图表现在提供有关悬停的更详细细分。 将鼠标悬停在优先级区段上会显示工具提示，其中显示案例总数以及未结和已结案例的数量。
 
-1. **[!UICONTROL 产品状态]**&#x200B;构件现在支持交互式产品筛选。 通过直接从主页中选择一个或多个产品，可以过滤系统状态警报。 在此构件中选择产品时，不再重定向到[status.adobe.com](http://status.adobe.com/zh-cn)。
+1. **[!UICONTROL 产品状态]**&#x200B;构件现在支持交互式产品筛选。 通过直接从主页中选择一个或多个产品，可以过滤系统状态警报。 在此构件中选择产品时，不再重定向到[status.adobe.com](http://status.adobe.com)。
 
 1. **[!UICONTROL 产品状态]**&#x200B;构件现在会以更直观的顺序列出产品。 首先显示有活动问题的产品，然后显示其余产品（按字母排序）。
 
