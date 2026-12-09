@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ ht-degree: 0%
 ![新](../adobe-support-tools-guide/assets/new.svg)新功能
 ![修复](../adobe-support-tools-guide/assets/fix.svg)修复和改进
 ![错误](../adobe-support-tools-guide/assets/bug.svg)已知问题
+
+## 2026年12月9日 — 在Experience League支持中提交Premium Learning案例
+
+1. 如果您已订阅Premium Learning，则现在可以在Experience League支持中提交有关Premium Learning的案例。
+
+1. Premium Learning权利不绑定到单个组织。 如果您登录的电子邮件地址有权访问Premium Learning，则您可以从所选的任何组织管理Premium Learning案例。
+
+1. 最初，案例只能通过经典案例表单提交。 Premium Learning的&#x200B;**AI聊天**&#x200B;将添加到未来版本中。
 
 ## 2026年9月15日 — 日本非上班时间支持的更新
 
