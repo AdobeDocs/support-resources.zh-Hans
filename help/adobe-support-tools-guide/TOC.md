@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 2%
 ---
 # Adobe支持和工具指南 {#adobe-support-tools-guide}
@@ -35,7 +35,7 @@ ht-degree: 2%
   - [采用全球管理](adobe-admin-console/adopt-global-administration.md)
   - [管理组织层次结构](adobe-admin-console/set-up-organizations.md)
   - [为多个组织和产品创建许可证分配报告](adobe-admin-console/create-license-assignment-reports-for-multiple-organizations.md)
-  - [在Global Admin Console中选择组织](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
+  - [在Global Admin Console中Select组织](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
   - [管理管理员](adobe-admin-console/manage-administrators.md)
   - [在Global Admin Console中管理产品配置文件](adobe-admin-console/manage-product-profiles.md)
   - [在Global Admin Console中更新组织策略](adobe-admin-console/update-policies.md)
@@ -53,6 +53,7 @@ ht-degree: 2%
   - [常见问题](faq.md)
 - Adobe Commerce支持 {#adobe-commerce-support}
   - [Adobe Commerce支持概述](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [Adobe Commerce on cloud基础架构常见问题解答](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Adobe Commerce假日准备工作 {#adobe-commerce-holiday-readiness}
     - [概述](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [性能优化](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
