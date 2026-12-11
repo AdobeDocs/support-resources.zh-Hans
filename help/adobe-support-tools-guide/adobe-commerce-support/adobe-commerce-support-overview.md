@@ -19,14 +19,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '78'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 # Adobe Commerce支持概述
 
 Adobe Commerce支持文章可帮助您打开和管理Adobe Commerce支持案例，了解策略和上报路径，在云基础架构上运行Adobe Commerce，应用修补程序，以及使用支持相关工具。
 
+有关云服务升级、维护、备份、扩展和支持的答案，请参阅[Adobe Commerce on cloud infrastructure常见问题解答](adobe-commerce-on-cloud-infrastructure-faq.md)。
+
 有关完整的支持指南（包括Commerce之外的产品），请参阅[Adobe支持和工具指南概述](../adobe-support-tools-guide-overview.md)。
+
 
