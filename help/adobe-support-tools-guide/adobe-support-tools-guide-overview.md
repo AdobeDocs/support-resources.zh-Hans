@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: f7e3b5a715c00225ec53f37866b80e65a10aaf5a
 workflow-type: tm+mt
 source-wordcount: '218'
 ht-degree: 0%
@@ -36,4 +36,3 @@ ht-degree: 0%
 - **[Adobe Admin Console](adobe-admin-console/admin-console-overview.md)** — 组织和Global Admin Console的管理：角色、用户、产品、策略、报表和相关任务。
 - **[Adobe Commerce支持](adobe-commerce-support/adobe-commerce-support-overview.md)** — Experience League中的Commerce支持，以及有关工具、云操作、安全和修补、票证实践、隐私和平台生命周期的文章。
 - **[Adobe Workfront支持](faq.md)** — Workfront上下文中Adobe业务平台和Admin Console的常见问题解答。
-
