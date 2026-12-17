@@ -56,8 +56,8 @@ ht-degree: 0%
 
 配置域和目录以符合组织的身份验证和安全要求。
 
-**将域链接到目录：**&#x200B;要阻止域上的用户创建帐户或使用组织电子邮件进行个人目的，[将域链接到启用了域实施的目录](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
+**将域链接到目录：**&#x200B;要阻止域上的用户创建帐户或使用组织电子邮件进行个人目的，[将域链接到启用了域实施的目录](https://helpx.adobe.com/cn/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
 
-**将域传输到其他目录：**&#x200B;若要允许个人在一个或多个域上使用组织电子邮件，请[将这些域传输到目标目录](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)，然后关闭对该目录的域强制实施。
+**将域传输到其他目录：**&#x200B;若要允许个人在一个或多个域上使用组织电子邮件，请[将这些域传输到目标目录](https://helpx.adobe.com/cn/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)，然后关闭对该目录的域强制实施。
 
-**允许自动创建帐户：**&#x200B;要允许用户创建仅包含电子邮件地址的Federated ID，请同时启用域实施和[自动创建帐户](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)。
+**允许自动创建帐户：**&#x200B;要允许用户创建仅包含电子邮件地址的Federated ID，请同时启用域实施和[自动创建帐户](https://helpx.adobe.com/cn/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)。
