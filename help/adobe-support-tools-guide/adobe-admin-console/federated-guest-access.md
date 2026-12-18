@@ -56,7 +56,7 @@ ht-degree: 1%
 - GenStudio
 - Workfront
 
-将任何其他产品分配给联合来宾[失败，没有使用许可证](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)。 要向外部合作伙伴提供其他产品，请使用提供适当许可证权利的[替代入门方法](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html)。
+将任何其他产品分配给联合来宾[失败，没有使用许可证](https://helpx.adobe.com/cn/business/enterprise/products-entitlements/manage-products/assign-products.html)。 要向外部合作伙伴提供其他产品，请使用提供适当许可证权利的[替代入门方法](https://helpx.adobe.com/cn/business/enterprise/users/users-and-groups/manage-users-individually.html)。
 
 ## 联合来宾访问的好处
 
@@ -121,9 +121,9 @@ IdP仍然是真相的来源。 外部合作伙伴必须先在组织IdP中拥有�
 
 载入联合来宾镜像载入常规联合用户：
 
-- **设置域：**&#x200B;管理员[在Admin Console中配置来宾域](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
+- **设置域：**&#x200B;管理员[在Admin Console中配置来宾域](https://helpx.adobe.com/cn/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
 - **添加用户：**&#x200B;联合来宾的添加方式与常规联合用户相同。
-- **分配产品：**&#x200B;产品是以相同方式[分配的](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)，但只能分配[支持的产品](#supported-products)。 不受支持的产品（例如Photoshop）会在不消费许可证的情况下失败。
+- **分配产品：**&#x200B;产品是以相同方式[分配的](https://helpx.adobe.com/cn/business/enterprise/products-entitlements/manage-products/assign-products.html)，但只能分配[支持的产品](#supported-products)。 不受支持的产品（例如Photoshop）会在不消费许可证的情况下失败。
 - **发送协作邀请：**&#x200B;邀请电子邮件包含拥有该资产或实例的组织的名称，这减少了用户切换配置文件或帐户时的混淆。
 
 为了简化联合来宾的登录体验，请考虑提供特定于目录的登录链接。 您可以在Admin Console中找到登录链接：
@@ -138,7 +138,7 @@ IdP仍然是真相的来源。 外部合作伙伴必须先在组织IdP中拥有�
 
 首次登录时，联盟来宾将验证其电子邮件地址并同意加入邀请组织。 之后，他们通过邀请公司（如员工）的IdP登录，包括通过IdP启动的登录。
 
-在标准Adobe登录页面上输入电子邮件地址不会打开联合来宾帐户。 请改用[IdP启动的登录](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)或管理员的登录链接。
+在标准Adobe登录页面上输入电子邮件地址不会打开联合来宾帐户。 请改用[IdP启动的登录](https://helpx.adobe.com/cn/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)或管理员的登录链接。
 
 当一个电子邮件地址链接到多个Adobe帐户时，帐户切换器会在登录后列出所有这些帐户。 与配置文件切换不同，切换帐户需要重新身份验证，因为每个帐户都有自己的联合身份验证或身份验证方法。
 
@@ -167,9 +167,9 @@ IdP仍然是真相的来源。 外部合作伙伴必须先在组织IdP中拥有�
 
 如果您已经将外部合作伙伴载入组织，请更新这些帐户，而不是创建新的联合来宾帐户。 这可避免资产或数据丢失。
 
-如果您使用外部合作伙伴的原始电子邮件地址添加外部合作伙伴，则必须更新其身份验证帐户。 请参阅[更改用户的标识类型](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html)。
+如果您使用外部合作伙伴的原始电子邮件地址添加外部合作伙伴，则必须更新其身份验证帐户。 请参阅[更改用户的标识类型](https://helpx.adobe.com/cn/business/enterprise/manage-users/switch-user-identity.html)。
 
-如果您将外部合作伙伴作为Federated ID添加到声明域的其他电子邮件地址下，则必须更新其电子邮件地址。 有关详细信息，请参阅[编辑用户详细信息](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)。
+如果您将外部合作伙伴作为Federated ID添加到声明域的其他电子邮件地址下，则必须更新其电子邮件地址。 有关详细信息，请参阅[编辑用户详细信息](https://helpx.adobe.com/cn/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)。
 
 **为什么联合来宾的产品分配失败？**
 
