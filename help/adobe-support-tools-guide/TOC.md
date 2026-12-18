@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
+source-git-commit: 43b0664b845b020bcd390bc77606df98bd7f6f37
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # Adobe支持和工具指南 {#adobe-support-tools-guide}
@@ -49,6 +49,8 @@ ht-degree: 2%
   - [下载审核日志和导出报告](adobe-admin-console/download-audit-logs-and-export-reports.md)
   - [将现有用户迁移到Adobe Admin Console](adobe-admin-console/migrate-existing-users-to-the-adobe-admin-console.md)
   - [将Frame.io用户管理迁移到Admin Console](adobe-admin-console/migrate-user-management-to-the-adobe-admin-console.md)
+  - [联合来宾访问](/help/adobe-support-tools-guide/adobe-admin-console/federated-guest-access.md)
+  - [受限身份验证的域实施](/help/adobe-support-tools-guide/adobe-admin-console/domain-enforcement-for-restricted-authentication.md)
 - Adobe Workfront支持 {#workfront}
   - [常见问题](faq.md)
 - Adobe Commerce支持 {#adobe-commerce-support}
