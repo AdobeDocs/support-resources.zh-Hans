@@ -36,7 +36,7 @@ ht-degree: 1%
 
 联合来宾访问使企业管理员能够在Adobe Admin Console中利用适用于内部员工的相同SSO和安全标准来了解外部代理、供应商和咨询人员。
 
->[!Important]
+>[ !Important]
 >
 >联合来宾访问仅适用于直接从Adobe购买企业计划并至少拥有一个Active Federated目录的组织。 如果组织满足这些条件，但Admin Console中缺少该功能，请联系[Adobe支持](https://adminconsole.adobe.com/support)。
 
